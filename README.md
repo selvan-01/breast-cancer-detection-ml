@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="thumbnail31.png" width="800">
+</p>
+
+---
+
 # 🧠 Breast Cancer Detection using Machine Learning
 
 > 🚀 An AI-powered web application that predicts whether a tumor is **Benign** or **Malignant** using multiple Machine Learning algorithms with a premium Streamlit UI.
@@ -149,6 +155,12 @@ Contributions are welcome! Feel free to fork this repo and improve the project.
 This project is open-source and available under the MIT License.  
 
 ---
+
+## 🔗 Links
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/senthamil45)
+- 🌍 [Portfolio](https://senthamill.vercel.app/)
+- 💻 [GitHub](https://github.com/selvan-01/breast-cancer-detection-ml.git)
 
 ## 💡 Author
 
